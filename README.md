@@ -32,3 +32,7 @@ Crypto brand colors. Inspired by [brand colors](https://github.com/reimertz/bran
 - [ ] Neo
 - [ ] Mina
 - [ ] Basic Attention Token
+
+## License
+
+The Sass source and project code are licensed under the [MIT License](LICENSE), as already declared in `package.json`. Referenced cryptocurrency brands, marks and associated third-party materials are not licensed by this project; their respective rights and terms remain applicable.
